@@ -10,4 +10,4 @@ As atividades desta seção têm como objetivo consolidar os conhecimentos apres
 
 - [ ] Atividade 01
 - [ ] Atividade 02
-- [ ] Atividade 03S
+- [ ] Atividade 03
